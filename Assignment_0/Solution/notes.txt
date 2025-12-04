@@ -1,0 +1,3 @@
+To install qemu use: sudo apt install qemu-system-x86
+Clone xv6: git clone https://github.com/mit-pdos/xv6-public.git
+Quit Qemu emulated terminal: ctrl + alt + q

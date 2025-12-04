@@ -1,0 +1,6 @@
+To implement system call, we need to modify these 5 files:-
+1. syscall.h : mapping of syscall to syscall number
+2. syscall.c : ptr to actual sys call implementations
+3. sysproc.c : implementation of syscall
+4. usys.S : list of syscalls exported by kernel
+5. user.h : syscall definitions in xv6
